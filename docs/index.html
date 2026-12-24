@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Medication extraction review</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Medication extraction review</h1>
+  <p>Each medication entry is shown beside the page it came from, so a person can approve or correct it. All patients, prescribers and facilities are invented. This page shows saved results and does not process files.</p>
+</header>
+<nav id="cases" class="cases" aria-label="Case files"></nav>
+<p id="source" class="source" role="note"></p>
+<dl id="stats" class="stats"></dl>
+<main class="work">
+  <section aria-label="Medication entries">
+    <div class="bar">
+      <p id="progress" aria-live="polite"></p>
+      <div class="buttons">
+        <button type="button" id="csv">Download CSV</button>
+        <button type="button" id="json">Download JSON</button>
+      </div>
+    </div>
+    <ol id="rows" class="rows"></ol>
+    <p class="hint">Your decisions stay in this browser. <button type="button" id="reset" class="link">Clear decisions for this case</button></p>
+  </section>
+  <section class="viewer" aria-label="Source page">
+    <div class="bar">
+      <p id="page-label"></p>
+      <div class="buttons">
+        <button type="button" id="prev">Previous page</button>
+        <button type="button" id="next">Next page</button>
+      </div>
+    </div>
+    <div id="sheet" class="sheet"><img id="page" alt=""></div>
+    <p id="page-hint" class="hint"></p>
+  </section>
+</main>
+<noscript>This page needs JavaScript to show the results.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

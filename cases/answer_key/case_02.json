@@ -1,0 +1,107 @@
+{
+  "case_id": "case_02",
+  "title": "Conflicting dose across records",
+  "synthetic": true,
+  "rows": [
+    {
+      "medication": "Metoprolol tartrate",
+      "dose": "25 mg",
+      "frequency": "twice daily",
+      "start_date": "2026-01-12",
+      "prescriber": "Dr. Samuel Voss",
+      "page": 1,
+      "status": "active",
+      "evidence": "Start metoprolol tartrate 25 mg twice daily on 01/12/2026"
+    },
+    {
+      "medication": "Apixaban",
+      "dose": "5 mg",
+      "frequency": "twice daily",
+      "start_date": "2026-01-12",
+      "prescriber": "Dr. Samuel Voss",
+      "page": 1,
+      "status": "active",
+      "evidence": "Start apixaban 5 mg twice daily on 01/12/2026"
+    },
+    {
+      "medication": "Metoprolol tartrate",
+      "dose": "50 mg",
+      "frequency": "twice daily",
+      "start_date": "2026-01-12",
+      "prescriber": "Dr. Samuel Voss",
+      "page": 2,
+      "status": "active",
+      "evidence": "Continues metoprolol tartrate 50 mg twice daily, started 01/12/2026 by Dr. Samuel Voss"
+    },
+    {
+      "medication": "Furosemide",
+      "dose": "20 mg",
+      "frequency": "every morning",
+      "start_date": "2026-02-09",
+      "prescriber": "Dr. Hannah Quill",
+      "page": 2,
+      "status": "active",
+      "evidence": "Start furosemide 20 mg every morning on 02/09/2026"
+    },
+    {
+      "medication": "Metoprolol tartrate",
+      "dose": "25 mg",
+      "frequency": "BID",
+      "start_date": "2026-01-12",
+      "prescriber": "Dr. Samuel Voss",
+      "page": 3,
+      "status": "active",
+      "evidence": "Metoprolol tartrate 25 mg BID 01/12/2026 Dr. Samuel Voss"
+    },
+    {
+      "medication": "Apixaban",
+      "dose": "5 mg",
+      "frequency": "BID",
+      "start_date": "2026-01-12",
+      "prescriber": "Dr. Samuel Voss",
+      "page": 3,
+      "status": "active",
+      "evidence": "Apixaban 5 mg BID 01/12/2026 Dr. Samuel Voss"
+    },
+    {
+      "medication": "Furosemide",
+      "dose": "20 mg",
+      "frequency": "every morning",
+      "start_date": "2026-02-09",
+      "prescriber": "Dr. Hannah Quill",
+      "page": 3,
+      "status": "active",
+      "evidence": "Furosemide 20 mg every morning 02/09/2026 Dr. Hannah Quill"
+    },
+    {
+      "medication": "Levothyroxine",
+      "dose": "75 mcg",
+      "frequency": "once daily",
+      "start_date": "2025-11-03",
+      "prescriber": "Dr. Hannah Quill",
+      "page": 3,
+      "status": "active",
+      "evidence": "Levothyroxine 75 mcg once daily 11/03/2025 Dr. Hannah Quill"
+    },
+    {
+      "medication": "Sertraline",
+      "dose": "25 mg",
+      "frequency": "once daily",
+      "start_date": "2026-01-20",
+      "prescriber": "Dr. Hannah Quill",
+      "page": 4,
+      "status": "stopped",
+      "evidence": "Sertraline 25 mg once daily was started 01/20/2026 by Dr. Hannah Quill"
+    },
+    {
+      "medication": "Sertraline",
+      "dose": "50 mg",
+      "frequency": "once daily",
+      "start_date": "2026-02-17",
+      "prescriber": "Dr. Hannah Quill",
+      "page": 4,
+      "status": "active",
+      "evidence": "Increase to sertraline 50 mg once daily, starting 02/17/2026"
+    }
+  ]
+}
